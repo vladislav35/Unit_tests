@@ -1,6 +1,6 @@
 import unittest
 
-from Test_python.Unit_tests.rectangle import area, perimeter
+from rectangle import area, perimeter
 
 
 class RectangleTestCase(unittest.TestCase):
